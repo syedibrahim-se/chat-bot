@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Chat Copywriter — Revolutionize Engagement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ░░ CURSOR GLOW ░░ -->
+<div id="cursor-glow"></div>
+
+<!-- ░░ NAVBAR ░░ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="logo">
+      <span class="logo-icon">⚡</span>
+      <span>CopyAI<span class="accent">Pro</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#demo">Live Demo</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+    </ul>
+    <a href="#demo" class="nav-cta">Try Free →</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ░░ HERO ░░ -->
+<section id="hero">
+  <canvas id="particle-canvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span> AI-Powered · Real-Time · Conversational
+    </div>
+    <h1 class="hero-title">
+      <span class="line" data-text="Revolutionize">Revolutionize</span>
+      <span class="line gradient-text" data-text="Customer Engagement">Customer Engagement</span>
+      <span class="line" data-text="with AI Chat">with AI Chat</span>
+    </h1>
+    <p class="hero-sub">
+      From bland to brilliant — AI copywriters that turn every conversation into a brand moment. No more boring chats. Just transformative experiences.
+    </p>
+    <div class="hero-actions">
+      <a href="#demo" class="btn-primary">
+        <span>Start for Free</span>
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#how" class="btn-ghost">
+        <span class="play-icon">▶</span> See How It Works
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="98">0</span><span>%</span><p>Engagement Lift</p></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="3">0</span><span>x</span><p>Conversion Rate</p></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="500">0</span><span>+</span><p>Brands Powered</p></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="chat-mockup" id="chat-mockup">
+      <div class="chat-header">
+        <div class="chat-avatar">
+          <div class="avatar-ring"></div>
+          <span>🤖</span>
+        </div>
+        <div>
+          <p class="chat-name">CopyAI Assistant</p>
+          <p class="chat-status"><span class="online-dot"></span> Online · Powered by GPT</p>
+        </div>
+        <div class="chat-actions">
+          <span>⋯</span>
+        </div>
+      </div>
+      <div class="chat-body" id="chat-body">
+        <!-- messages injected by JS -->
+      </div>
+      <div class="chat-input-bar">
+        <input type="text" id="demo-input" placeholder="Ask me anything…" autocomplete="off"/>
+        <button id="demo-send">
+          <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ MARQUEE STRIP ░░ -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>🚀 Revolutionize Engagement</span>
+    <span>✦</span>
+    <span>⚡ Unleash AI Power</span>
+    <span>✦</span>
+    <span>🔥 Chatbots on Steroids</span>
+    <span>✦</span>
+    <span>💎 From Bland to Brilliant</span>
+    <span>✦</span>
+    <span>🎯 Elevate Conversational Marketing</span>
+    <span>✦</span>
+    <span>🚀 Revolutionize Engagement</span>
+    <span>✦</span>
+    <span>⚡ Unleash AI Power</span>
+    <span>✦</span>
+    <span>🔥 Chatbots on Steroids</span>
+    <span>✦</span>
+    <span>💎 From Bland to Brilliant</span>
+    <span>✦</span>
+    <span>🎯 Elevate Conversational Marketing</span>
+    <span>✦</span>
+  </div>
+</div>
+
+<!-- ░░ FEATURES ░░ -->
+<section id="features">
+  <div class="section-header">
+    <p class="section-label">Why CopyAI Pro</p>
+    <h2>Chatbots on <span class="gradient-text">Steroids</span></h2>
+    <p class="section-desc">Everything you need to make your brand a conversational rockstar.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card" data-tilt>
+      <div class="feature-icon" style="--c:#6366f1">🧠</div>
+      <h3>Context-Aware AI</h3>
+      <p>Understands tone, brand voice, and customer intent to craft replies that feel genuinely human.</p>
+      <div class="feature-glow" style="--c:#6366f1"></div>
+    </div>
+    <div class="feature-card featured" data-tilt>
+      <div class="feature-badge">Most Popular</div>
+      <div class="feature-icon" style="--c:#ec4899">⚡</div>
+      <h3>Real-Time Copy Generation</h3>
+      <p>Generate persuasive, on-brand responses in milliseconds — no lag, no generic templates.</p>
+      <div class="feature-glow" style="--c:#ec4899"></div>
+    </div>
+    <div class="feature-card" data-tilt>
+      <div class="feature-icon" style="--c:#10b981">📈</div>
+      <h3>Conversion Optimizer</h3>
+      <p>A/B tests copy variants automatically and learns what drives clicks, sign-ups, and sales.</p>
+      <div class="feature-glow" style="--c:#10b981"></div>
+    </div>
+    <div class="feature-card" data-tilt>
+      <div class="feature-icon" style="--c:#f59e0b">🎨</div>
+      <h3>Brand Voice Engine</h3>
+      <p>Train the AI on your brand guidelines once — every message stays perfectly on-brand forever.</p>
+      <div class="feature-glow" style="--c:#f59e0b"></div>
+    </div>
+    <div class="feature-card" data-tilt>
+      <div class="feature-icon" style="--c:#3b82f6">🌍</div>
+      <h3>Multilingual Mastery</h3>
+      <p>Engage customers in 50+ languages with culturally nuanced, natural-sounding copy.</p>
+      <div class="feature-glow" style="--c:#3b82f6"></div>
+    </div>
+    <div class="feature-card" data-tilt>
+      <div class="feature-icon" style="--c:#8b5cf6">🔗</div>
+      <h3>Seamless Integrations</h3>
+      <p>Plug into Slack, WhatsApp, Intercom, Zendesk, and 100+ platforms in minutes.</p>
+      <div class="feature-glow" style="--c:#8b5cf6"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ HOW IT WORKS ░░ -->
+<section id="how">
+  <div class="section-header">
+    <p class="section-label">The Process</p>
+    <h2>From <span class="gradient-text">Bland</span> to Brilliant</h2>
+    <p class="section-desc">Three steps to transformative customer conversations.</p>
+  </div>
+  <div class="steps-container">
+    <div class="step-line"></div>
+    <div class="step" data-step="1">
+      <div class="step-num">01</div>
+      <div class="step-content">
+        <h3>Connect Your Platform</h3>
+        <p>Integrate with your existing chat tools via our one-click connectors or REST API. Zero downtime, instant activation.</p>
+      </div>
+      <div class="step-visual">
+        <div class="step-card">
+          <div class="integration-icons">
+            <span title="Slack">💬</span>
+            <span title="WhatsApp">📱</span>
+            <span title="Email">📧</span>
+            <span title="Web">🌐</span>
+          </div>
+          <p>Connect in &lt;2 minutes</p>
+        </div>
+      </div>
+    </div>
+    <div class="step" data-step="2">
+      <div class="step-num">02</div>
+      <div class="step-content">
+        <h3>Train Your Brand Voice</h3>
+        <p>Upload brand guidelines, past conversations, or just describe your tone. The AI learns and adapts in real time.</p>
+      </div>
+      <div class="step-visual">
+        <div class="step-card">
+          <div class="voice-bars">
+            <div class="bar" style="--h:40%"></div>
+            <div class="bar" style="--h:70%"></div>
+            <div class="bar" style="--h:55%"></div>
+            <div class="bar" style="--h:90%"></div>
+            <div class="bar" style="--h:65%"></div>
+            <div class="bar" style="--h:80%"></div>
+            <div class="bar" style="--h:45%"></div>
+          </div>
+          <p>Brand Voice Calibrated ✓</p>
+        </div>
+      </div>
+    </div>
+    <div class="step" data-step="3">
+      <div class="step-num">03</div>
+      <div class="step-content">
+        <h3>Watch Engagement Soar</h3>
+        <p>Every chat becomes a conversion opportunity. Real-time analytics show you exactly what's working.</p>
+      </div>
+      <div class="step-visual">
+        <div class="step-card">
+          <div class="mini-chart">
+            <svg viewBox="0 0 120 60" preserveAspectRatio="none">
+              <polyline points="0,55 20,45 40,35 60,25 80,15 100,8 120,3" fill="none" stroke="url(#grad)" stroke-width="2.5"/>
+              <defs>
+                <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#6366f1"/>
+                  <stop offset="100%" stop-color="#ec4899"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <p>+98% Engagement ↑</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ LIVE DEMO ░░ -->
+<section id="demo">
+  <div class="section-header">
+    <p class="section-label">Interactive Demo</p>
+    <h2>Say Goodbye to <span class="gradient-text">Boring Chats</span></h2>
+    <p class="section-desc">Pick a scenario and watch the AI craft brilliant copy instantly.</p>
+  </div>
+  <div class="demo-container">
+    <div class="demo-scenarios">
+      <p class="scenarios-label">Choose a scenario:</p>
+      <div class="scenario-pills">
+        <button class="pill active" data-scenario="ecommerce">🛍️ E-Commerce</button>
+        <button class="pill" data-scenario="saas">💻 SaaS Onboarding</button>
+        <button class="pill" data-scenario="support">🎧 Customer Support</button>
+        <button class="pill" data-scenario="sales">💰 Sales Outreach</button>
+      </div>
+      <div class="scenario-info" id="scenario-info">
+        <h4>E-Commerce Assistant</h4>
+        <p>AI that upsells, cross-sells, and recovers abandoned carts — all through natural conversation.</p>
+        <ul>
+          <li>✓ Personalized product recommendations</li>
+          <li>✓ Cart abandonment recovery</li>
+          <li>✓ Post-purchase upsell flows</li>
+        </ul>
+      </div>
+    </div>
+    <div class="demo-chat-wrap">
+      <div class="demo-chat" id="demo-chat">
+        <div class="demo-chat-header">
+          <span class="demo-avatar">🤖</span>
+          <div>
+            <p>AI Copywriter</p>
+            <span class="typing-indicator" id="typing-ind" style="display:none">
+              <span></span><span></span><span></span>
+            </span>
+          </div>
+          <button class="reset-btn" id="reset-demo">↺ Reset</button>
+        </div>
+        <div class="demo-messages" id="demo-messages"></div>
+        <div class="demo-quick-replies" id="quick-replies"></div>
+        <div class="demo-input-row">
+          <input type="text" id="demo-chat-input" placeholder="Type your message…" autocomplete="off"/>
+          <button id="demo-chat-send">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ TESTIMONIALS ░░ -->
+<section id="testimonials">
+  <div class="section-header">
+    <p class="section-label">Success Stories</p>
+    <h2>Brands Becoming <span class="gradient-text">Rockstars</span></h2>
+  </div>
+  <div class="testimonials-track-wrap">
+    <div class="testimonials-track" id="testi-track">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Our chat conversion rate tripled in the first month. CopyAI Pro didn't just improve our chatbot — it completely transformed how we talk to customers."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="--bg:#6366f1">SL</div>
+          <div><strong>Sarah Lin</strong><span>CMO, ShopNova</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"From bland auto-replies to brilliant brand conversations. Our NPS jumped 40 points. The AI genuinely sounds like us — not a robot."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="--bg:#ec4899">MR</div>
+          <div><strong>Marcus Reid</strong><span>Head of CX, Luminary SaaS</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"We handle 10,000 chats a day. CopyAI Pro makes every single one feel personal. It's like having a team of elite copywriters on call 24/7."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="--bg:#10b981">AK</div>
+          <div><strong>Aisha Kamara</strong><span>VP Growth, FinEdge</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The brand voice engine is witchcraft. We uploaded our style guide and within hours the AI was writing copy our team couldn't tell apart from our own."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="--bg:#f59e0b">JP</div>
+          <div><strong>Jake Park</strong><span>Brand Director, Neon Retail</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Multilingual support was the game-changer for us. We expanded to 12 new markets without hiring a single new support agent."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="--bg:#3b82f6">LM</div>
+          <div><strong>Lucia Morales</strong><span>CEO, GlobalCart</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-controls">
+      <button id="testi-prev">←</button>
+      <div class="testi-dots" id="testi-dots"></div>
+      <button id="testi-next">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ CTA SECTION ░░ -->
+<section id="cta">
+  <div class="cta-bg-orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+  <div class="cta-content">
+    <p class="section-label">Get Started Today</p>
+    <h2>Ready to Unleash the <span class="gradient-text">Power of AI</span>?</h2>
+    <p>Join 500+ brands already transforming their customer conversations. No credit card required.</p>
+    <div class="cta-form">
+      <input type="email" id="cta-email" placeholder="Enter your work email…"/>
+      <button id="cta-btn" class="btn-primary">
+        <span>Get Early Access</span>
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+    <p class="cta-note">✓ Free 14-day trial &nbsp;·&nbsp; ✓ No credit card &nbsp;·&nbsp; ✓ Cancel anytime</p>
+  </div>
+</section>
+
+<!-- ░░ FOOTER ░░ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo"><span class="logo-icon">⚡</span><span>CopyAI<span class="accent">Pro</span></span></div>
+      <p>Transforming conversations into conversions — one message at a time.</p>
+    </div>
+    <div class="footer-links">
+      <div><h4>Product</h4><a href="#">Features</a><a href="#">Pricing</a><a href="#">Integrations</a><a href="#">Changelog</a></div>
+      <div><h4>Company</h4><a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a><a href="#">Press</a></div>
+      <div><h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Security</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 CopyAI Pro. All rights reserved.</p>
+    <div class="social-links">
+      <a href="#" aria-label="Twitter">𝕏</a>
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="GitHub">⌥</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
